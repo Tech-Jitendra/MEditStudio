@@ -4,15 +4,12 @@
   surfaceSecondary: '#22222D',
   black: '#000000',
   white: '#FFFFFF',
-
   primary: '#9B6DFF',
   primaryDark: '#7040C8',
   primaryLight: '#B99AFF',
-
   text: '#FFFFFF',
   textSecondary: '#A1A1AA',
   textMuted: '#71717A',
-
   border: '#30303D',
   success: '#22C55E',
   danger: '#EF4444',

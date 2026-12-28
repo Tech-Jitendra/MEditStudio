@@ -17,7 +17,6 @@ import {
 
 import MediaPreview from '../features/media-library/components/MediaPreview';
 import { useMediaPicker } from '../features/media-library/hooks/useMediaPicker';
-
 import type { MediaFilter } from '../features/media-library/types/media.types';
 
 import { COLORS } from '../theme/colors';
