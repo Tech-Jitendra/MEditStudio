@@ -17,7 +17,8 @@
     },
     "plugins": [
       "expo-router",
-      "expo-dev-client"
+      "expo-dev-client",
+      "expo-video"
     ],
     "experiments": {
       "typedRoutes": true

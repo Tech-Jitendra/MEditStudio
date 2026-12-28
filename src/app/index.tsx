@@ -115,6 +115,26 @@ export default function HomeScreen() {
         </View>
 
         <Pressable
+          onPress={() => router.push('/media-library')}
+          style={{
+            backgroundColor: COLORS.surface,
+            padding: 18,
+            borderRadius: 16,
+            borderWidth: 1,
+            borderColor: COLORS.border,
+            marginTop: 16,
+          }}
+        >
+          <Text style={{ color: COLORS.text, fontSize: 16, fontWeight: '700' }}>
+            Media Library
+          </Text>
+
+          <Text style={{ color: COLORS.textSecondary, marginTop: 5 }}>
+            Import photos and videos from your device.
+          </Text>
+        </Pressable>
+
+        <Pressable
           style={styles.emptyProjects}
           onPress={() => router.push('/projects')}
         >
