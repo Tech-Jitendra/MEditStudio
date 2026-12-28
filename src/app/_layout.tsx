@@ -6,7 +6,7 @@ import { COLORS } from '../theme/colors';
 export default function RootLayout() {
   return (
     <>
-      <StatusBar style="light" backgroundColor={COLORS.background} />
+      <StatusBar style="light"/>
 
       <Stack
         screenOptions={{

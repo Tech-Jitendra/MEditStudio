@@ -7,14 +7,12 @@
     "icon": "./assets/images/icon.png",
     "scheme": "editstudio",
     "userInterfaceStyle": "dark",
-    "newArchEnabled": true,
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "package": "com.editstudio.app",
       "versionCode": 1,
-      "edgeToEdgeEnabled": true,
       "softwareKeyboardLayoutMode": "pan"
     },
     "plugins": [
